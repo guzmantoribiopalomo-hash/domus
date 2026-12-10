@@ -13,6 +13,8 @@ https://semver.org/lang/es/
 
 ## [Unreleased]
 
+- Definición de la política de conservación histórica de ramas.
+
 ### Added
 
 - Inicialización del repositorio del proyecto Domus.

@@ -143,7 +143,7 @@ del proyecto.
 - [ ] Publicar la rama.
 - [ ] Crear Pull Request.
 - [ ] Integrar en develop.
-- [ ] Eliminar la rama de trabajo.
+- [ ] Verificar la conservación de la rama de trabajo.
 
 #### Criterios de aceptación
 

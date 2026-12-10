@@ -63,6 +63,21 @@ Las ramas de versión seguirán el formato:
 - release/1.0.0
 - hotfix/1.0.1
 
+### Conservación de ramas
+
+Todas las ramas de trabajo se conservarán como histórico
+del proyecto, incluso después de su integración.
+
+- No se eliminarán las ramas locales ni remotas.
+- No se reutilizarán ramas de tareas finalizadas.
+- Cada nueva tarea dispondrá de su propia rama.
+- Las ramas cerradas permanecerán sin modificaciones.
+- No se habilitará la eliminación automática de ramas.
+- La integración de una rama no implicará su eliminación.
+
+El histórico permitirá consultar la evolución del proyecto
+y los cambios asociados a cada tarea DOMUS.
+
 ## 4. Convención de commits
 
 Se utilizará el estándar Conventional Commits.
