@@ -1,0 +1,135 @@
+# ==========================================
+# DOMUS - Git ignore configuration
+# ==========================================
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+web-build/
+*.tsbuildinfo
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# React Native / Expo
+.expo/
+.expo-shared/
+.metro-health-check*
+expo-env.d.ts
+*.apk
+*.aab
+*.ipa
+
+# Android
+.gradle/
+android/local.properties
+android/app/build/
+*.jks
+*.keystore
+
+# iOS
+ios/Pods/
+ios/build/
+*.xcuserstate
+xcuserdata/
+*.mobileprovision
+*.p12
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Docker
+docker-compose.override.yml
+compose.override.yml
+docker-data/
+
+# Home Assistant
+.homeassistant/
+home-assistant-data/
+secrets.yaml
+.storage/
+home-assistant_v2.db*
+home-assistant.log*
+
+# Security and credentials
+secrets/
+credentials/
+*.pem
+*.key
+*.crt
+*.pfx
+
+# Runtime data
+data/
+backups/
+uploads/
+tmp/
+temp/
+*.pid
+*.pid.lock
+
+# Cache
+.cache/
+.turbo/
+.eslintcache
+.prettiercache
+
+# Visual Studio Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# Other IDEs
+.idea/
+*.swp
+*.swo
+*~
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+.directory
+.Trash-*
